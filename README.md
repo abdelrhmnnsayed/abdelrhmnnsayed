@@ -15,6 +15,15 @@ I enjoy turning engineering concepts into working projects, strengthening my pro
 - ⚡ Interested in digital logic, circuits, instrumentation, control, and power-related engineering.
 - 🤝 Value clear communication, teamwork, and continuous learning.
 
+## ⚡ Areas of Interest
+
+I’m particularly interested in exploring how electrical engineering principles are applied in modern power and industrial systems, with a focus on:
+
+- **Power Systems & High-Voltage Engineering** — power generation, transmission, distribution, and high-voltage applications.
+- **Power Electronics** — power conversion, electronic converters, and efficient energy control.
+- **Electronics & Digital Systems** — electronic circuits, digital logic, and hardware design.
+- **Automation & Industrial Engineering** — industrial control, automation systems, and practical engineering applications.
+
 ## 🛠️ Skills & Tools
 
 | Area | Technologies / Topics |
