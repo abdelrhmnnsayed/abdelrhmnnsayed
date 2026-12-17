@@ -45,7 +45,7 @@ A C++ simulation of a car service center that models vehicle processing and serv
 ## 📫 Connect
 
 - **GitHub:** [@abdelrhmnnsayed](https://github.com/abdelrhmnnsayed)
-- **LinkedIn:** Add your LinkedIn profile link here.
+- **LinkedIn:** [linkedin.com/in/abdelrhmnnsayed](https://www.linkedin.com/in/abdelrhmnnsayed/)
 
 ---
 
